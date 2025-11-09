@@ -1,0 +1,3 @@
+['remote "test"']
+    url = gs://mlops_oppe_1
+    credentialpath = ../../../oppe/eng-copilot-473911-g1-80c1ed3e58c4.json
